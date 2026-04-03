@@ -27,7 +27,7 @@ def build_graph():
     graph_builder.add_edge("classify", "optimize")
     graph_builder.add_edge("optimize", "critic")
     graph_builder.add_edge("critic", "generate")
-    graph_builder.set_end_point('generate')
+    graph_builder.set_finish_point('generate')
 
     # Compile the graph
     return graph_builder.compile()
